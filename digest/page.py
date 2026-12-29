@@ -104,8 +104,8 @@ def page(d, sample=False):
         rows = [x for x in quiet if x["group"] == group]
         silent += fold(rows, line.format(n=count(len(rows), "email"), c=count(len(rows), "conversation")))
     strip = ('<p class="sample"><span>This is a demo. Every company, person and message is made up.</span>'
-             '<a href="https://github.com/snehow/catch-me-up">Back to GitHub</a></p>') if sample else ""
-    made = f'<p class="made"><a href="https://github.com/snehow" aria-label="Sneha on GitHub">{SIGN}</a></p>' if sample else ""
+             '<a href="https://github.com/SneSaidHey/catch-me-up">Back to GitHub</a></p>') if sample else ""
+    made = f'<p class="made"><a href="https://github.com/SneSaidHey" aria-label="Sneha on GitHub">{SIGN}</a></p>' if sample else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
