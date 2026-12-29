@@ -60,7 +60,7 @@ Each of those is a rule now. They're all in [RULES.md](RULES.md).
 ## Run it yourself
 
 ```
-git clone https://github.com/SneSaidHey/catch-me-up
+git clone https://github.com/snesaidhey/catch-me-up
 cd catch-me-up
 python3 run.py
 python3 ask.py "who should we chase?"
@@ -70,4 +70,4 @@ The page lands in `out/digest.html`. To use your own inbox, CRM and support desk
 
 ---
 
-[![By Sneha, with AI](docs/sign.svg)](https://github.com/SneSaidHey)
+[![By Sneha, with AI](docs/sign.svg)](https://github.com/snesaidhey)
