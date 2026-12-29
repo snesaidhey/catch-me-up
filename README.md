@@ -71,5 +71,3 @@ The page lands in `out/digest.html`. To use your own inbox, CRM and support desk
 ---
 
 [![Made by Sneha (and some AI)](docs/sign.svg)](https://github.com/sneharaj13 "Or.. Sneh-AI :p")
-
-I decided the rules and fixed what it got wrong. AI wrote the code.
