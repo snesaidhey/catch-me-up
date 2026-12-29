@@ -102,7 +102,7 @@ def page(d, sample=False):
         rows = [x for x in quiet if x["group"] == group]
         silent += fold(rows, line.format(n=count(len(rows), "email"), c=count(len(rows), "conversation")))
     strip = ('<p class="sample"><span>This is a demo. Every company, person and message is made up.</span>'
-             '<a href="https://github.com/sneharaj13/morning-briefing">Back to GitHub</a></p>') if sample else ""
+             '<a href="https://github.com/sneharaj13/catch-me-up">Back to GitHub</a></p>') if sample else ""
     made = ('<p class="made"><button onclick="this.classList.toggle(\'on\')"><span>Made by Sneha (and some AI).</span>'
             '<span aria-hidden="true">Or.. Sneh-AI :p</span></button></p>') if sample else ""
     return f"""<!DOCTYPE html>
@@ -110,12 +110,12 @@ def page(d, sample=False):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Morning Briefing</title>
+<title>Catch Me Up</title>
 <style>{CSS}</style>
 </head>
 <body>
 {strip}<main class="page">
-<header>{SUN}<div><h1>Morning Briefing</h1><p class="soft">Built {now.strftime('%A')} {now.day} {now.strftime('%B')} at {now.strftime('%H:%M')}.</p></div></header>
+<header>{SUN}<div><h1>Catch Me Up</h1><p class="soft">Built {now.strftime('%A')} {now.day} {now.strftime('%B')} at {now.strftime('%H:%M')}.</p></div></header>
 {warn}{band}
 {counts}
 <h2>Waiting on us today</h2>
