@@ -12,7 +12,7 @@ import sys
 
 from digest import rules as R
 from digest.build import People, build
-from digest.page import INTRO, page
+from digest.page import page
 from digest.store import Store
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -52,7 +52,7 @@ def card(d, url):
     return text + (f"\n{url}" if url else "")
 
 
-def morning(cfg, connector, store, now, out, intro=""):
+def morning(cfg, connector, store, now, out, sample=False):
     print(f"\n{now.strftime('%A')} {now.day} {now.strftime('%B')}, {now.strftime('%H:%M')}")
     since = now - dt.timedelta(days=R.LOOK_BACK_DAYS if store.run_days() else R.FIRST_RUN_DAYS)
     print("  1. Read")
@@ -70,7 +70,7 @@ def morning(cfg, connector, store, now, out, intro=""):
     print("  3. Save")
     print(f"     results, open threads and every decision are in {db_name(cfg)}")
     with open(os.path.join(out, "digest.html"), "w", encoding="utf-8") as f:
-        f.write(page(d, intro))
+        f.write(page(d, sample))
     print("  4. Deliver")
     print(f"     page: {os.path.join(out, 'digest.html')}")
     return d
@@ -90,7 +90,7 @@ def main():
             os.remove(db)
         store = Store(db)
         for m in SAMPLE_MORNINGS:
-            d = morning(cfg, connector, store, dt.datetime.fromisoformat(m), out, INTRO)
+            d = morning(cfg, connector, store, dt.datetime.fromisoformat(m), out, sample=True)
     else:
         store = Store(db)
         d = morning(cfg, connector, store, dt.datetime.now(dt.datetime.fromisoformat("2000-01-01T00:00:00" + cfg["utc_offset"]).tzinfo), out)
