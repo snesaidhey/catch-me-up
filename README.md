@@ -70,4 +70,4 @@ The page lands in `out/digest.html`. To use your own inbox, CRM and support desk
 
 ---
 
-[![Made by Sneha (and some AI)](docs/sign.svg)](https://github.com/snehow "Or.. Sneh-AI :p")
+[![By Sneha, with AI](docs/sign.svg)](https://github.com/snehow)
