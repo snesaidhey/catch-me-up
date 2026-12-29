@@ -1,0 +1,9 @@
+{
+  "connector": "sample",
+  "judge": "rules",
+  "our_domains": ["ourcompany.example", "ourcompany-support.example"],
+  "partners_file": "sample_data/partners.csv",
+  "utc_offset": "+00:00",
+  "page_url": "",
+  "output_folder": "out"
+}
