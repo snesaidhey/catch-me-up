@@ -1,4 +1,4 @@
-[![Morning Briefing](docs/banner.svg)](https://sneharaj13.github.io/morning-briefing/)
+[![Catch Me Up](docs/banner.svg)](https://sneharaj13.github.io/catch-me-up/)
 
 ## The problem
 
@@ -16,9 +16,9 @@ It pulls the last 30 days from all three tools and puts everything about the sam
 
 ## Demo
 
-[![The page, with made-up companies](docs/demo.png)](https://sneharaj13.github.io/morning-briefing/)
+[![The page, with made-up companies](docs/demo.png)](https://sneharaj13.github.io/catch-me-up/)
 
-**[Open the demo](https://sneharaj13.github.io/morning-briefing/)**. It has the same layout my team gets, and this repo's code built it. The companies are made up.
+**[Open the demo](https://sneharaj13.github.io/catch-me-up/)**. It has the same layout my team gets, and this repo's code built it. The companies are made up.
 
 ## The tech
 
@@ -60,8 +60,8 @@ Each of those is a rule now. They're all in [RULES.md](RULES.md).
 ## Run it yourself
 
 ```
-git clone https://github.com/sneharaj13/morning-briefing
-cd morning-briefing
+git clone https://github.com/sneharaj13/catch-me-up
+cd catch-me-up
 python3 run.py
 python3 ask.py "who should we chase?"
 ```

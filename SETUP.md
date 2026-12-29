@@ -7,7 +7,7 @@
 3. In `config.json`, set `connector` to `yours`, `our_domains` to every domain your side writes from, `partners_file` to your list, and `utc_offset` to your time zone, such as `+05:30`.
 4. Run `python3 run.py`.
 5. Fill in `send_card` to post the morning message to your chat tool.
-6. Schedule it. On Mac or Linux, this runs it at 9 AM on weekdays: `0 9 * * 1-5 cd /path/to/morning-briefing && python3 run.py`
+6. Schedule it. On Mac or Linux, this runs it at 9 AM on weekdays: `0 9 * * 1-5 cd /path/to/catch-me-up && python3 run.py`
 
 Keep keys in environment variables, never in these files. The `out` folder will hold real messages once you connect real tools. It is ignored by git, so keep it that way.
 
