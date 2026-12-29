@@ -13,6 +13,8 @@ with open(os.path.join(HERE, "font.woff2"), "rb") as f:
     FONT = "data:font/woff2;base64," + base64.b64encode(f.read()).decode()
 with open(os.path.join(HERE, "style.css"), encoding="utf-8") as f:
     CSS = f.read().replace("font.woff2", FONT)  # inside the page, so the page stays one file
+with open(os.path.join(HERE, "..", "docs", "sign.svg"), encoding="utf-8") as f:
+    SIGN = f.read().strip()
 
 DOTS = "".join(f'<circle cx="{x}" cy="{y}" r="{2.5 if (x-32)**2 + (y-32)**2 < 380 else 1.9}"/>'
                for x in range(5, 60, 6) for y in range(5, 60, 6) if (x-32)**2 + (y-32)**2 < 780)
@@ -103,8 +105,7 @@ def page(d, sample=False):
         silent += fold(rows, line.format(n=count(len(rows), "email"), c=count(len(rows), "conversation")))
     strip = ('<p class="sample"><span>This is a demo. Every company, person and message is made up.</span>'
              '<a href="https://github.com/snehow/catch-me-up">Back to GitHub</a></p>') if sample else ""
-    made = ('<p class="made"><button onclick="this.classList.toggle(\'on\')"><span>Made by Sneha (and some AI).</span>'
-            '<span aria-hidden="true">Or.. Sneh-AI :p</span></button></p>') if sample else ""
+    made = f'<p class="made"><a href="https://github.com/snehow" aria-label="Sneha on GitHub">{SIGN}</a></p>' if sample else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
