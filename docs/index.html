@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morning Briefing</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161616);--ink:light-dark(#161616,#f4f4f4);--soft:light-dark(#5a5a5a,#b8b8b8);
+--line:light-dark(#e0e0e0,#393939);--fill:light-dark(#f4f4f4,#262626);--blue:light-dark(#0f62fe,#78a9ff);
+--redb:light-dark(#ffd7d9,#a2191f);--redt:light-dark(#a2191f,#ffd7d9);--blueb:light-dark(#d0e2ff,#0043ce);--bluet:light-dark(#0043ce,#d0e2ff);--greyb:light-dark(#e0e0e0,#525252)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:960px;margin:auto;padding:64px 24px 96px}
+h1{font-size:40px;line-height:1.1;margin:0 0 10px;letter-spacing:-.01em}p{margin:0}ul{list-style:none;margin:0;padding:0}
+.lead{font-size:20px;max-width:34em;margin-bottom:12px}h2{font-size:22px;line-height:1.3;margin:64px 0 0}h2+.sub{margin-top:8px}h3{font-size:18px;margin:0 0 6px;display:flex;align-items:baseline;gap:8px}h3 small{font-weight:400}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;list-style:none;margin:24px 0 0;padding:0}.steps li{position:relative;border:0;border-top:2px solid var(--blue);padding-top:16px}.steps p{font-size:15px;color:var(--soft)}
+.steps li:not(:last-child)::after{content:"";position:absolute;right:-20px;top:-6px;width:8px;height:8px;border:solid var(--blue);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.sub,small,.when,.rule{color:var(--soft)}small{display:block;font-size:13px}.sub+.sub{margin-top:4px}
+.warn{margin-top:24px;padding:12px 16px;background:var(--fill);border-left:3px solid #f1c21b}
+[role=tablist]{display:flex;gap:28px;border-bottom:1px solid var(--line);margin-top:40px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:start}
+button:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+[role=tab]{min-height:44px;color:var(--soft);border-bottom:2px solid transparent;margin-bottom:-1px}
+[role=tab][aria-selected=true]{color:var(--ink);font-weight:600;border-color:var(--blue)}[role=tab] span{color:var(--soft);font-weight:400;margin-left:4px}
+li{border-bottom:1px solid var(--line)}li.group{padding:28px 8px 8px;font-weight:600}li.empty{padding:24px 8px;color:var(--soft)}
+.row{width:100%;display:grid;grid-template-columns:200px 1fr auto 10px;gap:20px;align-items:center;padding:16px 8px}.row:hover{background:var(--fill)}
+.who b{font-weight:600;font-size:15px}.when{font-size:14px;white-space:nowrap}
+.row i{width:8px;height:8px;border:solid var(--soft);border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.row[aria-expanded=true] i{transform:translateY(2px) rotate(-135deg)}
+.tag{display:inline-block;font-size:13px;line-height:24px;padding:0 10px;border-radius:12px;background:var(--greyb);white-space:nowrap}
+.red{background:var(--redb);color:var(--redt)}.blue{background:var(--blueb);color:var(--bluet)}
+.why{padding:2px 8px 24px 228px;max-width:800px}.why p{margin-top:10px}.rule{font-size:14px}.why a{color:var(--blue)}
+@media(max-width:720px){main{padding:36px 16px 64px}h1{font-size:32px}[role=tablist]{gap:14px;font-size:14px}[role=tab]{white-space:nowrap}h2{margin-top:48px}
+.steps{grid-template-columns:1fr;gap:22px}.steps li{border-top:0;border-left:2px solid var(--blue);padding:0 0 0 16px}.steps li:not(:last-child)::after{right:auto;left:-6px;top:auto;bottom:-16px;transform:rotate(135deg)}
+.row{grid-template-columns:1fr auto 10px;gap:6px 12px}.what{grid-column:1/-1;grid-row:2}.why{padding-left:8px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Morning Briefing</h1>
+<p class="lead">Reads a team's mailbox, CRM and support desk, and shows who needs a reply today.</p>
+<p class="sub">Built for a cybersecurity software company that works with global system integrators (GSIs), the large IT firms that resell and install its products.</p>
+<h2>How it runs</h2>
+<ol class="steps">
+<li><h3>Read<small>9:00 AM</small></h3><p>A scheduled run collects new messages from the shared mailbox, the CRM and the support desk.</p></li>
+<li><h3>Decide</h3><p>Scripts match and sort them. An AI model reads each conversation and judges whose turn it is.</p></li>
+<li><h3>Save</h3><p>The day's results go to a database. Open items carry over until someone replies.</p></li>
+<li><h3>Deliver<small>9:30 AM</small></h3><p>A chat bot sends each person a card linking to the digest, and answers questions from the saved results.</p></li>
+</ol>
+<h2>What the team sees</h2>
+<p class="sub">This page was built by the code in this repository from sample data. Every name, date and detail is invented. The sample uses wording rules in place of the AI model.</p>
+<p class="sub">Built Wednesday 11 March, 09:05. Click a row to see whose turn it is and why.</p>
+
+<div role="tablist" aria-label="Digest sections"><button role="tab" id="tab-waiting" aria-controls="waiting" aria-selected="true">Waiting on us <span>6</span></button><button role="tab" id="tab-new" aria-controls="new" aria-selected="false" tabindex=-1>What&#x27;s new <span>10</span></button><button role="tab" id="tab-quiet" aria-controls="quiet" aria-selected="false" tabindex=-1>No reply yet <span>4</span></button></div>
+<ul role="tabpanel" id="waiting" aria-labelledby="tab-waiting"><li><button class="row" aria-expanded="true" aria-controls="why-1"><span class="who"><b>Quillstone Partners</b><small>Support desk</small></span><span class="what">Fennimore Rail: test results and licence price</span><span class="tag red">Critical, 20 days</span><i></i></button>
+<div class="why" id="why-1"><span class="tag red">Our turn</span> <span class="tag ">Quote owed</span><p>Ilse Varga asked for a price on February 18. No reply has reached them since. Owen Tarrant wrote on February 19, but only to colleagues.</p><p class="rule">Only a message the partner receives counts as a reply. Internal notes do not end the wait.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-2"><span class="who"><b>Vellanthe Digital</b><small>Mailbox</small></span><span class="what">Customer data location, Aldersby Hospitals bid</span><span class="tag red">Critical, 14 days</span><i></i></button>
+<div class="why" id="why-2" hidden><span class="tag red">Our turn</span> <span class="tag ">Chased us</span><p>Tomasz Brandl sent a reminder on February 24. No reply has reached them since.</p><p class="rule">A reminder keeps the wait open. The days count from the partner&#x27;s latest message.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-3"><span class="who"><b>Helmgarde Technologies</b><small>Mailbox and desk</small></span><span class="what">Vaultmere for Pellworth Foods</span><span class="tag red">Overdue, 8 days</span><i></i></button>
+<div class="why" id="why-3" hidden><span class="tag red">Our turn</span> <span class="tag ">Quote owed</span><p>Freya Castellane asked for a price on March 2. No reply has reached them since. It came by email and on ticket T-4519.</p><p class="rule">The same request in two places counts once.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-4"><span class="who"><b>Orrinshaw Consulting</b><small>Support desk</small></span><span class="what">Trial request: Auditwick</span><span class="tag red">Overdue, 7 days</span><i></i></button>
+<div class="why" id="why-4" hidden><span class="tag red">Our turn</span> <span class="tag ">Not picked up</span><p>Bram Okonjo filled in a web form on March 4. No reply has reached them since.</p><p class="rule">A web form that nobody has picked up counts as waiting on us.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-5"><span class="who"><b>Kestrivane</b><small>Mailbox</small></span><span class="what">Emberlog walkthrough</span><span class="when">1 day</span><i></i></button>
+<div class="why" id="why-5" hidden><span class="tag red">Our turn</span> <span class="tag ">Schedule</span><p>Henrik Abara offered times on March 9. No reply has reached them since.</p><p class="rule">Offering times is a request. A calendar invite is not.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-6"><span class="who"><b>Pellagrove Group</b><small>Mailbox, new</small></span><span class="what">Passfern for a bid due March 20</span><span class="when">Under a day</span><i></i></button>
+<div class="why" id="why-6" hidden><span class="tag red">Our turn</span> <span class="tag ">File owed</span><p>Yara Winslade asked for a document on March 10. No reply has reached them since. Saskia Penhallow wrote on March 10, but only to colleagues.</p><p class="rule">Only a message the partner receives counts as a reply. Internal notes do not end the wait.</p></div></li>
+</ul>
+<ul role="tabpanel" id="new" aria-labelledby="tab-new" hidden><li><button class="row" aria-expanded="false" aria-controls="why-7"><span class="who"><b>Helmgarde Technologies</b><small>CRM</small></span><span class="what">Freya Castellane, Vaultmere: lead status from Warm to Hot</span><span class="when">Changed</span><i></i></button>
+<div class="why" id="why-7" hidden><span class="tag grey">Nobody&#x27;s turn</span><p>This older task changed since the last digest. Jonas Fairweather owns it.</p><p class="rule">CRM tasks are listed for information. Their status never decides whose turn it is.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-8"><span class="who"><b>Pellagrove Group</b><small>Mailbox</small></span><span class="what">Auditwick setup guide</span><span class="when">March 10</span><i></i></button>
+<div class="why" id="why-8" hidden><span class="tag grey">Nobody&#x27;s turn</span><p>Rurik Amsel wrote last, to acknowledge our message. Nothing is asked of us.</p><p class="rule">Invites, thank-yous and acknowledgements ask nothing of us.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-9"><span class="who"><b>Kestrivane</b><small>Support desk, new</small></span><span class="what">Vaultmere demo for Strandvik Ferries</span><span class="when">March 10</span><i></i></button>
+<div class="why" id="why-9" hidden><span class="tag blue">Their turn</span><p>Jonas Fairweather wrote last on March 10 and Kestrivane has not replied.</p><p class="rule">When we wrote last and the partner received it, the next move is theirs.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-10"><span class="who"><b>Kestrivane</b><small>CRM, new</small></span><span class="what">Pilar Strandberg asked about Vaultmere</span><span class="when">March 10</span><i></i></button>
+<div class="why" id="why-10" hidden><span class="tag grey">Nobody&#x27;s turn</span><p>A CRM task owned by Jonas Fairweather, open. It shows work, not an unanswered message.</p><p class="rule">CRM tasks are listed for information. Their status never decides whose turn it is.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-11"><span class="who"><b>Tarnwick Global</b><small>Mailbox and desk, new</small></span><span class="what">Hardware security keys</span><span class="when">March 10</span><i></i></button>
+<div class="why" id="why-11" hidden><span class="tag blue">Their turn</span><p>The mailbox shows Renske Oduya writing last. Callum Wexford answered on ticket T-4540 on March 10, without copying the mailbox.</p><p class="rule">A reply on the support desk overrides the mailbox.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-12"><span class="who"><b>Quillstone Partners</b><small>Support desk</small></span><span class="what">Emberlog collector stops after a certificate change</span><span class="when">March 10</span><i></i></button>
+<div class="why" id="why-12" hidden><span class="tag grey">Nobody&#x27;s turn</span><p>A product support ticket from Quillstone Partners. The support team is handling it.</p><p class="rule">Product support belongs to the support team, so these are never counted as ours to answer.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-13"><span class="who"><b>Quillstone Partners</b><small>Mailbox, new</small></span><span class="what">Partner workshop</span><span class="when">March 10</span><i></i></button>
+<div class="why" id="why-13" hidden><span class="tag grey">Nobody&#x27;s turn</span><p>Mateus Lindqvist wrote last, but an invite needs no written answer.</p><p class="rule">Invites, thank-yous and acknowledgements ask nothing of us.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-14"><span class="who"><b>Vellanthe Digital</b><small>Mailbox, new</small></span><span class="what">Reseller terms</span><span class="when">March 10</span><i></i></button>
+<div class="why" id="why-14" hidden><span class="tag blue">Their turn</span><p>Noor Velasco wrote to people at Vellanthe Digital and copied us. The question is for them.</p><p class="rule">A partner writing to their own colleagues is not waiting on us, even when we are copied.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-15"><span class="who"><b>Tarnwick Global</b><small>CRM</small></span><span class="what">Edda Marlowe asked about Emberlog</span><span class="when">March 9</span><i></i></button>
+<div class="why" id="why-15" hidden><span class="tag grey">Nobody&#x27;s turn</span><p>A CRM task owned by Nerys Haldane, open. It shows work, not an unanswered message.</p><p class="rule">CRM tasks are listed for information. Their status never decides whose turn it is.</p></div></li>
+<li><button class="row" aria-expanded="false" aria-controls="why-16"><span class="who"><b>Orrinshaw Consulting</b><small>CRM</small></span><span class="what">Casimir Boateng asked about Auditwick</span><span class="when">March 6</span><i></i></button>
+<div class="why" id="why-16" hidden><span class="tag grey">Nobody&#x27;s turn</span><p>A CRM task owned by Saskia Penhallow, open. It shows work, not an unanswered message.</p><p class="rule">CRM tasks are listed for information. Their status never decides whose turn it is.</p></div></li>
+</ul>
+<ul role="tabpanel" id="quiet" aria-labelledby="tab-quiet" hidden><li class="group">Chase or close</li>
+<li><button class="row" aria-expanded="false" aria-controls="why-17"><span class="who"><b>Brackenveil Consulting</b><small>Mailbox</small></span><span class="what">Emberlog storage sizing</span><span class="when">15 days</span><i></i></button>
+<div class="why" id="why-17" hidden><span class="tag blue">Their turn</span><p>Owen Tarrant wrote last on February 23 and Brackenveil Consulting has not replied.</p><p class="rule">After 14 days without a reply, an email we sent is ready to chase or close.</p></div></li>
+<li class="group">Close or revive</li>
+<li><button class="row" aria-expanded="false" aria-controls="why-18"><span class="who"><b>Tarnwick Global</b><small>Mailbox</small></span><span class="what">Shared bid outline</span><span class="when">97 days</span><i></i></button>
+<div class="why" id="why-18" hidden><span class="tag blue">Their turn</span><p>Jonas Fairweather wrote last on December 3 and Tarnwick Global has not replied.</p><p class="rule">Nothing is dropped for age. After 60 days, close it or revive it.</p></div></li>
+<li class="group">Check back</li>
+<li><button class="row" aria-expanded="false" aria-controls="why-19"><span class="who"><b>Orrinshaw Consulting</b><small>Mailbox</small></span><span class="what">Strandvik Ferries review</span><span class="when">29 days</span><i></i></button>
+<div class="why" id="why-19" hidden><span class="tag blue">Their turn</span><p>Isolde Farrow asked us to wait on February 9. Two weeks have passed, so ask whether anything has changed.</p><p class="rule">A request to wait parks the thread, then brings it back after 14 days.</p></div></li>
+<li class="group">Too soon to chase</li>
+<li><button class="row" aria-expanded="false" aria-controls="why-20"><span class="who"><b>Dunmarrow Services</b><small>Mailbox</small></span><span class="what">Contact at Oakhollow Insurance</span><span class="when">6 days</span><i></i></button>
+<div class="why" id="why-20" hidden><span class="tag blue">Their turn</span><p>Saskia Penhallow wrote last on March 5 and Dunmarrow Services has not replied.</p><p class="rule">An email we sent 3 to 14 days ago is too soon to chase.</p></div></li>
+</ul>
+</main>
+<script>
+{
+  const tabs = [...document.querySelectorAll("[role=tab]")];
+  const show = tab => tabs.forEach(t => {
+    const on = t === tab;
+    t.setAttribute("aria-selected", on);
+    t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+  });
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => show(t));
+    t.addEventListener("keydown", e => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      const next = tabs[(i + step + tabs.length) % tabs.length];
+      show(next);
+      next.focus();
+    });
+  });
+  document.querySelectorAll(".row").forEach(row => row.addEventListener("click", () => {
+    const why = document.getElementById(row.getAttribute("aria-controls"));
+    why.hidden = !why.hidden;
+    row.setAttribute("aria-expanded", !why.hidden);
+  }));
+}
+</script>
+</body>
+</html>
