@@ -1,0 +1,98 @@
+[
+ {
+  "id": "k1",
+  "contact": "Pilar Strandberg",
+  "contact_email": "pilar@kestrivane.example",
+  "company": "Kestrivane",
+  "product": "Vaultmere",
+  "owner": "Jonas Fairweather",
+  "task_status": "Open",
+  "lead_status": "Hot",
+  "stage": "Contacted",
+  "due": "2026-03-17",
+  "created": "2026-03-10T14:20:00+00:00",
+  "changes": []
+ },
+ {
+  "id": "k2",
+  "contact": "Edda Marlowe",
+  "contact_email": "edda@tarnwick.example",
+  "company": "Corlett Water",
+  "product": "Emberlog",
+  "owner": "Nerys Haldane",
+  "task_status": "Open",
+  "lead_status": "Warm",
+  "stage": "Evaluation",
+  "due": "2026-03-20",
+  "created": "2026-03-09T10:00:00+00:00",
+  "changes": []
+ },
+ {
+  "id": "k3",
+  "contact": "Casimir Boateng",
+  "contact_email": "casimir@mail.example",
+  "company": "Orrinshaw Consulting Ltd",
+  "product": "Auditwick",
+  "owner": "Saskia Penhallow",
+  "task_status": "Open",
+  "lead_status": "Cold",
+  "stage": "Not qualified",
+  "due": "2026-03-24",
+  "created": "2026-03-06T16:10:00+00:00",
+  "changes": []
+ },
+ {
+  "id": "k4",
+  "contact": "Freya Castellane",
+  "contact_email": "freya@helmgarde.example",
+  "company": "Helmgarde Technologies",
+  "product": "Vaultmere",
+  "owner": "Jonas Fairweather",
+  "task_status": "Open",
+  "lead_status": "Warm",
+  "stage": "Proposal",
+  "due": "2026-03-12",
+  "created": "2026-02-27T09:00:00+00:00",
+  "changes": [
+   {
+    "at": "2026-03-10T15:00:00+00:00",
+    "field": "lead_status",
+    "value": "Hot"
+   }
+  ]
+ },
+ {
+  "id": "k5",
+  "contact": "Rurik Amsel",
+  "contact_email": "rurik@pellagrove.example",
+  "company": "Pellagrove Group",
+  "product": "Auditwick",
+  "owner": "Saskia Penhallow",
+  "task_status": "Open",
+  "lead_status": "Warm",
+  "stage": "Evaluation",
+  "due": "2026-03-10",
+  "created": "2026-02-20T09:00:00+00:00",
+  "changes": [
+   {
+    "at": "2026-03-10T16:30:00+00:00",
+    "field": "due",
+    "value": "2026-03-24"
+   }
+  ]
+ },
+ {
+  "id": "k6",
+  "contact": "Linnea Ashgrove",
+  "contact_email": "linnea@tessaly.example",
+  "company": "Tessaly Airports",
+  "product": "Rostercairn",
+  "owner": "Nerys Haldane",
+  "task_status": "Open",
+  "lead_status": "Warm",
+  "stage": "Contacted",
+  "due": "2026-03-18",
+  "created": "2026-03-08T09:00:00+00:00",
+  "changes": []
+ }
+]

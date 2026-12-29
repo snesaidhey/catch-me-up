@@ -1,0 +1,325 @@
+[
+ {
+  "id": "m01",
+  "thread": "",
+  "subject": "Shared bid outline",
+  "from": "jonas@ourcompany.example",
+  "name": "Jonas Fairweather",
+  "to": [
+   "edda@tarnwick.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2025-12-03T11:00:00+00:00",
+  "text": "Hi Edda, here is the outline for the shared bid. Tell me what you would change."
+ },
+ {
+  "id": "m02",
+  "thread": "",
+  "subject": "Strandvik Ferries review",
+  "from": "callum@ourcompany.example",
+  "name": "Callum Wexford",
+  "to": [
+   "isolde@orrinshaw.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-02-04T14:00:00+00:00",
+  "text": "Hi Isolde, shall we book the review for next week?"
+ },
+ {
+  "id": "m03",
+  "thread": "",
+  "subject": "Re: Strandvik Ferries review",
+  "from": "isolde@orrinshaw.example",
+  "name": "Isolde Farrow",
+  "to": [
+   "callum@ourcompany.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-02-09T10:00:00+00:00",
+  "text": "The customer has paused this until the new budget year. We will come back to you in April."
+ },
+ {
+  "id": "m04",
+  "thread": "",
+  "subject": "Customer data location, Aldersby Hospitals bid",
+  "from": "nerys@ourcompany.example",
+  "name": "Nerys Haldane",
+  "to": [
+   "tomasz@vellanthe.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-02-12T09:30:00+00:00",
+  "text": "Hi Tomasz, the bid pack is attached."
+ },
+ {
+  "id": "m05",
+  "thread": "",
+  "subject": "Re: Customer data location, Aldersby Hospitals bid",
+  "from": "tomasz@vellanthe.example",
+  "name": "Tomasz Brandl",
+  "to": [
+   "nerys@ourcompany.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-02-17T15:10:00+00:00",
+  "text": "Could you tell us which country Emberlog stores customer data in?"
+ },
+ {
+  "id": "m06",
+  "thread": "",
+  "subject": "Re: Customer data location, Aldersby Hospitals bid",
+  "from": "tomasz@vellanthe.example",
+  "name": "Tomasz Brandl",
+  "to": [
+   "nerys@ourcompany.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-02-24T16:40:00+00:00",
+  "text": "Hi Nerys, any update on this? The hospital has asked us again."
+ },
+ {
+  "id": "m07",
+  "thread": "",
+  "subject": "Emberlog storage sizing",
+  "from": "owen@ourcompany.example",
+  "name": "Owen Tarrant",
+  "to": [
+   "anton@brackenveil.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-02-23T16:30:00+00:00",
+  "text": "Hi Anton, I can walk you through storage on a call. When suits you?"
+ },
+ {
+  "id": "m08",
+  "thread": "",
+  "subject": "Vaultmere for Pellworth Foods [#T-4519]",
+  "from": "jonas@ourcompany.example",
+  "name": "Jonas Fairweather",
+  "to": [
+   "freya@helmgarde.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-02-27T10:00:00+00:00",
+  "text": "Hi Freya, how many administrator accounts do they have?"
+ },
+ {
+  "id": "m09",
+  "thread": "",
+  "subject": "Re: Vaultmere for Pellworth Foods [#T-4519]",
+  "from": "freya@helmgarde.example",
+  "name": "Freya Castellane",
+  "to": [
+   "jonas@ourcompany.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-03-02T11:20:00+00:00",
+  "text": "310 administrator accounts across two sites. Please send the quote when you can."
+ },
+ {
+  "id": "m10",
+  "thread": "",
+  "subject": "Contact at Oakhollow Insurance",
+  "from": "saskia@ourcompany.example",
+  "name": "Saskia Penhallow",
+  "to": [
+   "merrick@dunmarrow.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-03-05T09:00:00+00:00",
+  "text": "Hi Merrick, who looks after identity at Oakhollow?"
+ },
+ {
+  "id": "m11",
+  "thread": "",
+  "subject": "Emberlog walkthrough",
+  "from": "callum@ourcompany.example",
+  "name": "Callum Wexford",
+  "to": [
+   "henrik@kestrivane.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-03-06T10:00:00+00:00",
+  "text": "Hi Henrik, happy to show you the product. When works?"
+ },
+ {
+  "id": "m12",
+  "thread": "",
+  "subject": "Re: Emberlog walkthrough",
+  "from": "henrik@kestrivane.example",
+  "name": "Henrik Abara",
+  "to": [
+   "callum@ourcompany.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-03-09T10:15:00+00:00",
+  "text": "We are available on Friday at 11:00 or Monday at 15:00."
+ },
+ {
+  "id": "m13",
+  "thread": "",
+  "subject": "Automatic reply: Emberlog storage sizing",
+  "from": "anton@brackenveil.example",
+  "name": "Anton Mirecki",
+  "to": [
+   "owen@ourcompany.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-02-23T16:31:00+00:00",
+  "text": "I am away until Thursday."
+ },
+ {
+  "id": "m14",
+  "thread": "",
+  "subject": "Hardware security keys [#T-4540]",
+  "from": "renske@tarnwick.example",
+  "name": "Renske Oduya",
+  "to": [
+   "partners@ourcompany.example"
+  ],
+  "cc": [],
+  "at": "2026-03-10T09:40:00+00:00",
+  "text": "Does Passfern work with hardware security keys?"
+ },
+ {
+  "id": "m15",
+  "thread": "",
+  "subject": "Reseller terms",
+  "from": "noor@vellanthe.example",
+  "name": "Noor Velasco",
+  "to": [
+   "legal@vellanthe.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-03-10T11:45:00+00:00",
+  "text": "Could you review the reseller terms before Friday?"
+ },
+ {
+  "id": "m16",
+  "thread": "",
+  "subject": "Partner workshop",
+  "from": "mateus@quillstone.example",
+  "name": "Mateus Lindqvist",
+  "to": [
+   "owen@ourcompany.example",
+   "callum@ourcompany.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-03-10T12:20:00+00:00",
+  "text": "Join the meeting on March 19 at 10:00. Meeting ID and passcode are below."
+ },
+ {
+  "id": "m17",
+  "thread": "",
+  "subject": "Auditwick setup guide",
+  "from": "saskia@ourcompany.example",
+  "name": "Saskia Penhallow",
+  "to": [
+   "rurik@pellagrove.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-03-09T15:00:00+00:00",
+  "text": "Hi Rurik, the setup guide is attached."
+ },
+ {
+  "id": "m18",
+  "thread": "",
+  "subject": "Re: Auditwick setup guide",
+  "from": "rurik@pellagrove.example",
+  "name": "Rurik Amsel",
+  "to": [
+   "saskia@ourcompany.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-03-10T16:00:00+00:00",
+  "text": "Thanks Saskia, received."
+ },
+ {
+  "id": "m19",
+  "thread": "",
+  "subject": "Passfern for a bid due March 20",
+  "from": "yara@pellagrove.example",
+  "name": "Yara Winslade",
+  "to": [
+   "partners@ourcompany.example"
+  ],
+  "cc": [],
+  "at": "2026-03-10T17:30:00+00:00",
+  "text": "Please send us the security datasheet for Passfern."
+ },
+ {
+  "id": "m20",
+  "thread": "",
+  "subject": "Fwd: Passfern for a bid due March 20",
+  "from": "saskia@ourcompany.example",
+  "name": "Saskia Penhallow",
+  "to": [
+   "nerys@ourcompany.example"
+  ],
+  "cc": [
+   "partners@ourcompany.example"
+  ],
+  "at": "2026-03-10T17:50:00+00:00",
+  "text": "Nerys, do you have the latest one?"
+ },
+ {
+  "id": "m21",
+  "thread": "",
+  "subject": "Undeliverable: Partner newsletter",
+  "from": "postmaster@ourcompany.example",
+  "name": "",
+  "to": [
+   "partners@ourcompany.example"
+  ],
+  "cc": [],
+  "at": "2026-03-10T13:00:00+00:00",
+  "text": "The message could not be delivered."
+ },
+ {
+  "id": "m22",
+  "thread": "",
+  "subject": "Webinar registration: Identity basics",
+  "from": "noreply@events.example",
+  "name": "",
+  "to": [
+   "partners@ourcompany.example"
+  ],
+  "cc": [],
+  "at": "2026-03-10T13:30:00+00:00",
+  "text": "A new person has registered."
+ }
+]

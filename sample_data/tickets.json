@@ -1,0 +1,264 @@
+[
+ {
+  "id": "t4471",
+  "number": "T-4471",
+  "subject": "Fennimore Rail: test results and licence price",
+  "status": "Waiting on partner",
+  "contact": "ilse@quillstone.example",
+  "created": "2026-02-10T09:00:00+00:00",
+  "messages": [
+   {
+    "id": "T-4471-1",
+    "from": "ilse@quillstone.example",
+    "name": "Ilse Varga",
+    "to": [
+     "help@ourcompany-support.example"
+    ],
+    "cc": [],
+    "at": "2026-02-10T09:00:00+00:00",
+    "text": "We would like to start the Emberlog trial for Fennimore Rail.",
+    "channel": "email"
+   },
+   {
+    "id": "T-4471-2",
+    "from": "owen@ourcompany.example",
+    "name": "Owen Tarrant",
+    "to": [
+     "ilse@quillstone.example"
+    ],
+    "cc": [],
+    "at": "2026-02-12T11:00:00+00:00",
+    "text": "The trial is ready. Tell me when testing ends.",
+    "channel": "email"
+   },
+   {
+    "id": "T-4471-3",
+    "from": "ilse@quillstone.example",
+    "name": "Ilse Varga",
+    "to": [
+     "owen@ourcompany.example"
+    ],
+    "cc": [],
+    "at": "2026-02-18T10:12:00+00:00",
+    "text": "Testing is finished. We need the signed-off results and a price for 4,200 users.",
+    "channel": "email"
+   },
+   {
+    "id": "T-4471-4",
+    "from": "owen@ourcompany.example",
+    "name": "Owen Tarrant",
+    "to": [
+     "sales@ourcompany.example"
+    ],
+    "cc": [],
+    "at": "2026-02-19T09:20:00+00:00",
+    "text": "I will take this one.",
+    "channel": "email"
+   },
+   {
+    "id": "T-4471-5",
+    "from": "ilse@quillstone.example",
+    "name": "Ilse Varga",
+    "to": [
+     "owen@ourcompany.example"
+    ],
+    "cc": [],
+    "at": "2026-03-03T08:00:00+00:00",
+    "text": "I am out of the office until March 9.",
+    "channel": "email"
+   }
+  ]
+ },
+ {
+  "id": "t4498",
+  "number": "T-4498",
+  "subject": "Quote for 50 extra Auditwick licences",
+  "status": "Closed",
+  "contact": "henrik@kestrivane.example",
+  "created": "2026-02-26T10:40:00+00:00",
+  "messages": [
+   {
+    "id": "T-4498-1",
+    "from": "henrik@kestrivane.example",
+    "name": "Henrik Abara",
+    "to": [
+     "help@ourcompany-support.example"
+    ],
+    "cc": [],
+    "at": "2026-02-26T10:40:00+00:00",
+    "text": "Please quote for 50 more licences.",
+    "channel": "email"
+   },
+   {
+    "id": "T-4498-2",
+    "from": "callum@ourcompany.example",
+    "name": "Callum Wexford",
+    "to": [
+     "henrik@kestrivane.example"
+    ],
+    "cc": [],
+    "at": "2026-02-27T09:00:00+00:00",
+    "text": "The quote is attached.",
+    "channel": "email"
+   }
+  ]
+ },
+ {
+  "id": "t4512",
+  "number": "T-4512",
+  "subject": "Emberlog collector stops after a certificate change",
+  "status": "Open",
+  "contact": "ansel@quillstone.example",
+  "created": "2026-03-02T09:00:00+00:00",
+  "messages": [
+   {
+    "id": "T-4512-1",
+    "from": "ansel@quillstone.example",
+    "name": "Ansel Dubrovnik",
+    "to": [
+     "help@ourcompany-support.example"
+    ],
+    "cc": [],
+    "at": "2026-03-02T09:00:00+00:00",
+    "text": "The collector stops every night.",
+    "channel": "email"
+   },
+   {
+    "id": "T-4512-2",
+    "from": "ansel@quillstone.example",
+    "name": "Ansel Dubrovnik",
+    "to": [
+     "help@ourcompany-support.example"
+    ],
+    "cc": [],
+    "at": "2026-03-10T14:00:00+00:00",
+    "text": "Here are the new log files.",
+    "channel": "email"
+   }
+  ]
+ },
+ {
+  "id": "t4519",
+  "number": "T-4519",
+  "subject": "Vaultmere for Pellworth Foods",
+  "status": "Waiting on partner",
+  "contact": "freya@helmgarde.example",
+  "created": "2026-02-27T10:05:00+00:00",
+  "messages": [
+   {
+    "id": "T-4519-1",
+    "from": "jonas@ourcompany.example",
+    "name": "Jonas Fairweather",
+    "to": [
+     "freya@helmgarde.example"
+    ],
+    "cc": [],
+    "at": "2026-02-27T10:05:00+00:00",
+    "text": "Hi Freya, how many administrator accounts do they have?",
+    "channel": "email"
+   },
+   {
+    "id": "T-4519-2",
+    "from": "freya@helmgarde.example",
+    "name": "Freya Castellane",
+    "to": [
+     "jonas@ourcompany.example"
+    ],
+    "cc": [],
+    "at": "2026-03-02T11:21:00+00:00",
+    "text": "310 administrator accounts across two sites. Please send the quote when you can.",
+    "channel": "email"
+   }
+  ]
+ },
+ {
+  "id": "t4533",
+  "number": "T-4533",
+  "subject": "Trial request: Auditwick",
+  "status": "Open",
+  "contact": "bram@orrinshaw.example",
+  "created": "2026-03-04T08:30:00+00:00",
+  "messages": [
+   {
+    "id": "T-4533-1",
+    "from": "bram@orrinshaw.example",
+    "name": "Bram Okonjo",
+    "to": [
+     "help@ourcompany-support.example"
+    ],
+    "cc": [],
+    "at": "2026-03-04T08:30:00+00:00",
+    "text": "Name: Bram Okonjo. Product: Auditwick. Users: 300.",
+    "channel": "web_form"
+   }
+  ]
+ },
+ {
+  "id": "t4540",
+  "number": "T-4540",
+  "subject": "Hardware security keys",
+  "status": "Open",
+  "contact": "renske@tarnwick.example",
+  "created": "2026-03-10T09:41:00+00:00",
+  "messages": [
+   {
+    "id": "T-4540-1",
+    "from": "renske@tarnwick.example",
+    "name": "Renske Oduya",
+    "to": [
+     "help@ourcompany-support.example"
+    ],
+    "cc": [],
+    "at": "2026-03-10T09:41:00+00:00",
+    "text": "Does Passfern work with hardware security keys?",
+    "channel": "email"
+   },
+   {
+    "id": "T-4540-2",
+    "from": "callum@ourcompany.example",
+    "name": "Callum Wexford",
+    "to": [
+     "renske@tarnwick.example"
+    ],
+    "cc": [],
+    "at": "2026-03-10T14:10:00+00:00",
+    "text": "Yes, it works with any FIDO2 key.",
+    "channel": "email"
+   }
+  ]
+ },
+ {
+  "id": "t4544",
+  "number": "T-4544",
+  "subject": "Vaultmere demo for Strandvik Ferries",
+  "status": "Open",
+  "contact": "pilar@kestrivane.example",
+  "created": "2026-03-10T13:15:00+00:00",
+  "messages": [
+   {
+    "id": "T-4544-1",
+    "from": "pilar@kestrivane.example",
+    "name": "Pilar Strandberg",
+    "to": [
+     "help@ourcompany-support.example"
+    ],
+    "cc": [],
+    "at": "2026-03-10T13:15:00+00:00",
+    "text": "We would like a demo.",
+    "channel": "email"
+   },
+   {
+    "id": "T-4544-2",
+    "from": "jonas@ourcompany.example",
+    "name": "Jonas Fairweather",
+    "to": [
+     "pilar@kestrivane.example"
+    ],
+    "cc": [],
+    "at": "2026-03-10T15:30:00+00:00",
+    "text": "Gladly. Would Tuesday or Wednesday suit you?",
+    "channel": "email"
+   }
+  ]
+ }
+]
