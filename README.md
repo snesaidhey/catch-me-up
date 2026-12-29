@@ -1,4 +1,4 @@
-[![Catch Me Up](docs/banner.svg)](https://sneharaj13.github.io/catch-me-up/)
+[![Catch Me Up](docs/banner.svg)](https://snehow.github.io/catch-me-up/)
 
 ## The problem
 
@@ -16,9 +16,9 @@ It pulls the last 30 days from all three tools and puts everything about the sam
 
 ## Demo
 
-[![The page, with made-up companies](docs/demo.png)](https://sneharaj13.github.io/catch-me-up/)
+[![The page, with made-up companies](docs/demo.png)](https://snehow.github.io/catch-me-up/)
 
-**[Open the demo](https://sneharaj13.github.io/catch-me-up/)**. It has the same layout my team gets, and this repo's code built it. The companies are made up.
+**[Open the demo](https://snehow.github.io/catch-me-up/)**. It has the same layout my team gets, and this repo's code built it. The companies are made up.
 
 ## The tech
 
@@ -60,7 +60,7 @@ Each of those is a rule now. They're all in [RULES.md](RULES.md).
 ## Run it yourself
 
 ```
-git clone https://github.com/sneharaj13/catch-me-up
+git clone https://github.com/snehow/catch-me-up
 cd catch-me-up
 python3 run.py
 python3 ask.py "who should we chase?"
@@ -70,4 +70,4 @@ The page lands in `out/digest.html`. To use your own inbox, CRM and support desk
 
 ---
 
-[![Made by Sneha (and some AI)](docs/sign.svg)](https://github.com/sneharaj13 "Or.. Sneh-AI :p")
+[![Made by Sneha (and some AI)](docs/sign.svg)](https://github.com/snehow "Or.. Sneh-AI :p")
