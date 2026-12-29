@@ -105,7 +105,7 @@ class Rules(unittest.TestCase):
             self.assertEqual(self.one([mail("1", WE, THEY, days, "Hello")])["group"], group, days)
 
     def test_tiers(self):
-        for days, tier in ((6, ">6 days<"), (7, "Overdue, 7 days"), (14, "Critical, 14 days")):
+        for days, tier in ((6, "Quote owed"), (7, "Overdue, 7 days"), (14, "Critical, 14 days")):
             self.again()
             self.assertIn(tier, page(self.run_it([mail("1", THEY, WE, days, "What is the price?")])))
 
